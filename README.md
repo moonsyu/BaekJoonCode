@@ -4,7 +4,6 @@
 [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub)로 제출한 코드가 자동으로 업로드됩니다.
 
 > 연동일 : 2025.03.19
-> 연동 전에 푼 문제는 올라가 있지 않습니다. 전체 풀이 기록은 [solved.ac 프로필](https://solved.ac/profile/sangok0104)에서 확인할 수 있습니다.
 
 ---
 
